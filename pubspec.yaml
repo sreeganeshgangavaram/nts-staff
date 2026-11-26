@@ -1,0 +1,29 @@
+name: nts_staff
+description: RGUKT RKV non teaching staff outpass
+publish_to: none
+version: 1.2.1+4
+environment:
+  sdk: ^3.13.7
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.5.0
+  shared_preferences: ^2.5.2
+  intl: ^0.20.2
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: CampusSans
+      fonts:
+        - asset: assets/fonts/DMSans.ttf
+    - family: CampusTelugu
+      fonts:
+        - asset: assets/fonts/Telugu-Regular.ttf
+        - asset: assets/fonts/Telugu-Bold.ttf
+          weight: 700
+  assets:
+    - assets/fonts/OFL-DMSans.txt
+    - assets/fonts/NOTICE-Telugu.txt
+    - assets/images/logo.png
+    - assets/images/library.webp
+    - assets/images/valley_gate.webp

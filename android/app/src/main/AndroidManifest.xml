@@ -13,6 +13,7 @@
         <service android:name="in.rgukt.rkv.outpass.AlertJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true"/>
         <activity
             android:name=".MainActivity"
+            android:screenOrientation="portrait"
             android:exported="true"
             android:launchMode="singleTop"
             android:taskAffinity=""

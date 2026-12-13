@@ -10,6 +10,8 @@ dependencies:
   http: ^1.5.0
   shared_preferences: ^2.5.2
   intl: ^0.20.2
+  file_picker: ^10.2.0
+  qr_flutter: ^4.1.0
 flutter:
   uses-material-design: true
   fonts:
@@ -25,5 +27,6 @@ flutter:
     - assets/fonts/OFL-DMSans.txt
     - assets/fonts/NOTICE-Telugu.txt
     - assets/images/logo.png
+    - assets/images/login_campus.jpg
     - assets/images/library.webp
     - assets/images/valley_gate.webp
